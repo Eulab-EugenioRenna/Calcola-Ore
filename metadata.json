@@ -1,0 +1,5 @@
+{
+  "name": "Calcolatore Ore Lavorate",
+  "description": "Un'applicazione web per calcolare automaticamente le ore totali lavorate inserendo gli orari di inizio e fine di un massimo di due turni.",
+  "requestFramePermissions": []
+}
